@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Velora</title>
+    <style>
+        *{
+            font-family: 'poppins',sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <div class="container min-h-screen px-8 py-5 bg-[url('images/banner2.jpg')] bg-center bg-cover relative">
+        <nav class="flex items-center justify-between space-x-8">
+            <h1 class="text-4xl font-bold tracking-wide">Velora</h1>
+            <ul class="text-center text-lg">
+                <li class="list-none inline-block px-5 cursor-pointer">Home</li>
+                <li class="list-none inline-block px-5 cursor-pointer">Shop</li>
+                <li class="list-none inline-block px-5 cursor-pointer">About Us</li>
+                <li class="list-none inline-block px-5 cursor-pointer">Contact</li>
+                <li class="list-none inline-block px-5 cursor-pointer">
+                    <i class="fa-solid fa-cart-shopping fa-beat fa-lg" class="w-8 cursor-pointer"></i></li>
+            </ul>
+        </nav>
+        <div class="absolute right-16 top-1/3 max-w-xl text-right items-center justify-center">
+            <h2 class="text-5xl font-semibold leading-tight">Discover <span class="font-light italic">Your Style</span></h2>
+            <p class="mt-4 text-lg text-black ">Step into elegance with Velora — a modern clothing brand crafted for confident women. Explore timeless pieces and everyday essentials </p>
+            <button class="mt-6 bg-black text-white font-medium px-6 py-3 rounded-full border border-black hover:bg-transparent hover:text-black transition duration-300 ">Shop Now</button>
+        </div>
+    </div>
+
+    <!-- Hot Deals -->
+<section class="w-1/2 mx-auto mt-14 ">
+    <h1 class="text-center text-3xl font-semibold mb-10">Hot Deals</h1>
+
+    <div class="flex flex-col md:flex-row items-center justify-between gap-10 ">
+
+        <!-- Card 1 -->
+        <div class="text-center">
+            <img class="w-64 h-100 object-cover mb-5" src="./images/spring.jpg">
+            <h3 class="text-lg font-bold">Spring Collection</h3>
+            <button class="mt-4 bg-black text-white font-medium px-6 py-3 rounded-full border border-black hover:bg-transparent hover:text-black transition duration-300">
+                Shop Now
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="text-center">
+            <img class="w-64 h-100 object-cover mb-5" src="./images/luxury.jpg">
+            <h3 class="text-lg font-bold">Prime Collection</h3>
+            <button class="mt-4 bg-black text-white font-medium px-6 py-3 rounded-full border border-black hover:bg-transparent hover:text-black transition duration-300">
+                Shop Now
+            </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="text-center">
+            <img class="w-64 h-100 object-cover mb-5" src="./images/winter.jpg">
+            <h3 class="text-lg font-bold">Winter Collection</h3>
+            <button class="mt-4 bg-black text-white font-medium px-6 py-3 rounded-full border border-black hover:bg-transparent hover:text-black transition duration-300">
+                Shop Now
+            </button>
+        </div>
+    </div>
+</section>
+
+<div class="w-full min-h-screen p-8">
+    <h1 class="text-3xl font-bold text-center mb-10 mt-10">Featured Products</h1>
+    <!-- card1 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-gray-100 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop9.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">White Sweatshirt</h2>
+            <span class="text-normal font-semibold text-gray-700">$76.00</span>
+        </div>
+        </div>
+        <!-- card2 -->
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop1.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Women's Floral Dress</h2>
+            <span class="text-normal font-semibold text-gray-700">$56.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop3.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Brown Sweater</h2>
+            <span class="text-normal font-semibold text-gray-700">$75.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop4.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Cardigan</h2>
+            <span class="text-normal font-semibold text-gray-700">$23.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop5.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Embroidary Shirt</h2>
+            <span class="text-normal font-semibold text-gray-700">$98.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop6.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Women's Floral Dress</h2>
+            <span class="text-normal font-semibold text-gray-700">$34.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop10.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Women's Long Coat</h2>
+            <span class="text-normal font-semibold text-gray-700">$125.00</span>
+        </div>
+        </div>
+        <div class="bg-gray-200 shadow-md overflow-hidden transform transition-all hover:-translate-y-2 duration-300 hover:shadow-2xl"> 
+            <img src="./images/shop8.jpg" alt="" class="w-full h-64 object-cover">
+        <div class="p-2">
+            <h2 class="font-bold text-lg mb-2">Formal Shirt</h2>
+            <span class="text-normal font-semibold text-gray-700">$99.00</span>
+        </div>
+        </div>
+    </div>
+</div>
+
+<!-- offer-banner -->
+
+<section class="relative w-full  mt-15 mb-15 bg-[url('images/offer-banner.jpg')] bg-center bg-cover min-h-[40vh]">
+    <div class="absolute inset-0 bg-black/40"></div>
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 text-black">
+        <h2 class="text-6xl font-extrabold tracking-tight">30% <span class="font-black italic">OFF</span></h2>
+        <p class="mt-4 text-xl opacity-90">Fashionable Women's Wear</p>
+        <button class="mt-6 bg-black text-white font-medium px-6 py-3 rounded-full border border-black hover:bg-transparent hover:text-black transition duration-300 ">Shop Now</button>
+    </div>
+</section>
+
+<!-- footer -->
+<footer class="bg-black text-white py-10">
+    <div class="container mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+    <div>
+        <h2 class="text-xl font-semibold mb-3">Velora</h2>
+        <p class="text-gray-300 text-sm">Making your experience better with quality content and services.</p>
+    </div>
+    <div>
+        <ul class="space-y-2 text-gray-300">
+            <li><a href="#" class="hover:text-white">Home</a></li>
+            <li><a href="#" class="hover:text-white">About</a></li>
+            <li><a href="#" class="hover:text-white">Contact</a></li>
+        </ul>
+    </div>
+    <div>
+        <h2 class="text-xl font-semibold mb-3">Follow Us On</h2>
+        <div class="flex justify-center md:justify-start space-x-4 text-2xl">
+            <a href="#" class="hover:text-gray-400"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="hover:text-gray-400"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-gray-400"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="hover:text-gray-400"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+
+    </div>
+    <div class="text-center text-gray-400 text-sm mt-10">
+        © 2025 Velora — All Rights Reserved.
+    </div>
+
+    </div>
+</footer>
+
+
+
+</body>
+</html>
